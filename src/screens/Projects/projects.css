@@ -1,0 +1,249 @@
+.projects {
+    width: 390px;
+    height: 844px;
+    background: #fff;
+    position: relative;
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+}
+
+.projects--filled {
+    overflow: hidden;
+}
+
+.projects__glow {
+    position: absolute;
+    top: -138px;
+    left: -18px;
+    width: 278px;
+    height: 278px;
+    border-radius: 50%;
+    background: #fff5cd;
+    filter: blur(48px);
+    pointer-events: none;
+}
+
+.projects__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    text-align: center;
+    padding-bottom: 120px;
+}
+
+.projects__illustration {
+    width: 390px;
+    height: auto;
+    margin-bottom: -60px;
+}
+
+.projects__text {
+    font-family: "VAG World", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #131515;
+    line-height: 28px;
+    white-space: pre-line;
+}
+
+.projects__dashboard {
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    overflow-y: auto;
+    padding: 43px 16px 120px;
+    scrollbar-width: none;
+}
+
+.projects__dashboard::-webkit-scrollbar {
+    display: none;
+}
+
+.projects__heading {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.projects__title {
+    margin: 0;
+    font-family: "VAG World", sans-serif;
+    font-size: 26px;
+    color: #131515;
+}
+
+.projects__count {
+    font-family: "Caveat", cursive;
+    font-size: 28px;
+    line-height: 1;
+    color: #b1c7d6;
+}
+
+.projects__cards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.projects__card {
+    position: relative;
+    min-height: 135px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.26), rgba(255, 255, 255, 0.09));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), inset 0 -1px 10px rgba(0, 0, 0, 0.03);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    display: grid;
+    grid-template-columns: 118px 1fr 54px;
+    align-items: center;
+    column-gap: 12px;
+    padding: 16px 14px 16px 16px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.projects__card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, rgba(232,102,120,0.6), rgba(255,245,205,0.6));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+}
+
+.projects__card--active {
+    background: #ea6b7f;
+    box-shadow: none;
+}
+
+.projects__card--active::before {
+    background: linear-gradient(135deg, rgba(255,255,255,0.34), rgba(255,245,205,0.2));
+}
+
+.projects__card-image {
+    width: 115px;
+    height: 102px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.projects__card-info {
+    align-self: start;
+    padding-top: 2px;
+}
+
+.projects__card-title {
+    margin: 0 0 4px;
+    font-family: "VAG World", sans-serif;
+    font-size: 18px;
+    line-height: 1.12;
+    color: #131515;
+}
+
+.projects__card-status {
+    margin: 0;
+    font-family: "AA Stetica Regular", sans-serif;
+    font-size: 16px;
+    color: #131515;
+}
+
+.projects__card-arrow {
+    position: relative;
+    width: 42px;
+    height: 42px;
+    border: none;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-self: end;
+    cursor: pointer;
+    padding: 0;
+}
+
+.projects__card-arrow::before {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    border-radius: 50%;
+    background: #ea6b7f;
+    filter: blur(16px);
+    z-index: 0;
+}
+
+.projects__card-arrow img {
+    position: relative;
+    z-index: 1;
+    width: 14px;
+    height: 24px;
+}
+
+.projects__card--active .projects__card-title,
+.projects__card--active .projects__card-status {
+    color: #ffffff;
+}
+
+.projects__fab {
+    position: absolute;
+    right: 24px;
+    bottom: 120px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    background: linear-gradient(135deg, rgba(255,255,255,0.25), rgba(255,255,255,0.05));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.6), inset 0 -1px 8px rgba(0,0,0,0.05);
+    z-index: 100000;
+    overflow: hidden;
+}
+
+.projects__fab::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    padding: 1px;
+    background: linear-gradient(135deg, rgba(232,102,120,0.6), rgba(255,245,205,0.6));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+}
+
+.projects__fab::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 50%;
+    background: linear-gradient(to bottom, rgba(255,255,255,0.35), transparent);
+    border-radius: 50%;
+}
+
+.projects__fab--dashboard {
+    right: 16px;
+    bottom: 119px;
+    z-index: 10001;
+}
+
+.projects__fab-arrow {
+    position: absolute;
+    right: 80px;
+    bottom: 160px;
+    width: 60px;
+    pointer-events: none;
+}

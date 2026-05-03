@@ -1,0 +1,189 @@
+.tools {
+    position: relative;
+    width: 390px;
+    height: 844px;
+    background: #fff;
+    overflow: visible;
+}
+
+.tools__glow {
+    position: absolute;
+    top: -138px;
+    left: -18px;
+    width: 278px;
+    height: 278px;
+    border-radius: 50%;
+    background: #fff5cd;
+    filter: blur(48px);
+    pointer-events: none;
+}
+
+.tools__content {
+    position: relative;
+    z-index: 1;
+    padding: 43px 16px 0;
+}
+
+.tools__title {
+    margin: 0 0 36px;
+    font-family: "VAG World", sans-serif;
+    font-size: 26px;
+    line-height: 1.2;
+    color: #131515;
+}
+
+.tools__cards {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.tools__card {
+    position: relative;
+    min-height: 110px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.26), rgba(255, 255, 255, 0.09));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), inset 0 -1px 10px rgba(0, 0, 0, 0.03);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    padding: 18px 14px 16px 16px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 1fr 44px;
+    align-items: center;
+    gap: 10px;
+    overflow: hidden;
+}
+
+.tools__card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, rgba(232,102,120,0.6), rgba(255,245,205,0.6));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+}
+
+.tools__card--active {
+    background: #ea6b7f;
+    box-shadow: none;
+}
+
+.tools__card--active::before {
+    background: linear-gradient(135deg, rgba(255,255,255,0.34), rgba(255,245,205,0.18));
+}
+
+.tools__card-text {
+    align-self: start;
+}
+
+.tools__card-title {
+    margin: 0 0 8px;
+    font-family: "AA Stetica Medium", sans-serif;
+    font-size: 18px;
+    line-height: 1.12;
+    color: #131515;
+}
+
+.tools__card-description {
+    margin: 0;
+    font-family: "AA Stetica Regular", sans-serif;
+    font-size: 16px;
+    line-height: 1.15;
+    color: #131515;
+}
+
+.tools__card-arrow {
+    position: relative;
+    width: 42px;
+    height: 42px;
+    border: none;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-self: end;
+    padding: 0;
+    cursor: pointer;
+}
+
+.tools__card-arrow::before {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    border-radius: 50%;
+    background: #ea6b7f;
+    filter: blur(16px);
+    z-index: 0;
+}
+
+.tools__card-arrow img {
+    position: relative;
+    z-index: 1;
+    width: 14px;
+    height: 24px;
+}
+
+.tools__card--active .tools__card-title,
+.tools__card--active .tools__card-description {
+    color: #ffffff;
+}
+
+.tools__fab {
+    position: absolute;
+    right: 24px;
+    bottom: 120px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    padding: 0;
+    box-sizing: border-box;
+    cursor: pointer;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    background: linear-gradient(135deg, rgba(255,255,255,0.25), rgba(255,255,255,0.05));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.6), inset 0 -1px 8px rgba(0,0,0,0.05);
+    z-index: 10021;
+    overflow: hidden;
+}
+
+.tools__fab::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    padding: 1px;
+    background: linear-gradient(135deg, rgba(232,102,120,0.6), rgba(255,245,205,0.6));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+}
+
+.tools__fab::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 50%;
+    background: linear-gradient(to bottom, rgba(255,255,255,0.35), transparent);
+    border-radius: 50%;
+}
+
+.tools__fab img {
+    display: block;
+}
+
+.tools__fab--dashboard {
+    right: 24px;
+    bottom: 119px;
+    z-index: 10001;
+}

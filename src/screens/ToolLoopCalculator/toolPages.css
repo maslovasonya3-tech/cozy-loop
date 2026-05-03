@@ -1,0 +1,165 @@
+.tool-page {
+    position: relative;
+    width: 390px;
+    height: 844px;
+    background: #fff;
+    overflow: visible;
+}
+
+.tool-page__glow {
+    position: absolute;
+    top: -138px;
+    left: -18px;
+    width: 278px;
+    height: 278px;
+    border-radius: 50%;
+    background: #fff5cd;
+    filter: blur(48px);
+    pointer-events: none;
+}
+
+.tool-page__content {
+    position: relative;
+    z-index: 1;
+    padding: 43px 16px 120px;
+    box-sizing: border-box;
+}
+
+.tool-page__content--calculator {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.tool-page__header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 34px;
+}
+
+.tool-page__back {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 12px;
+    height: 20px;
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+}
+
+.tool-page__back img {
+    width: 12px;
+    height: 20px;
+}
+
+.tool-page__title {
+    margin: 0;
+    font-family: "VAG World", sans-serif;
+    font-size: 26px;
+    color: #131515;
+}
+
+.tool-page__section-title {
+    margin: 0 0 14px;
+    font-family: "AA Stetica Regular", sans-serif;
+    font-size: 16px;
+    line-height: 1.2;
+    color: #131515;
+}
+
+.tool-page__fields {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.tool-page__field {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 40px;
+    border-radius: 16px;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.26), rgba(255, 255, 255, 0.09));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), inset 0 -1px 10px rgba(0, 0, 0, 0.03);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+.tool-page__field::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, rgba(232, 102, 120, 0.6), rgba(255, 245, 205, 0.6));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+}
+
+.tool-page__input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: transparent;
+    padding: 0 14px;
+    box-sizing: border-box;
+    font-family: "AA Stetica Regular", sans-serif;
+    font-size: 16px;
+    color: #131515;
+    outline: none;
+}
+
+.tool-page__input::placeholder {
+    color: #cfcfcf;
+}
+
+.tool-page__calculate {
+    align-self: center;
+    width: 160px;
+    height: 42px;
+    margin-top: 39px;
+    border: none;
+    border-radius: 16px;
+    background: #b1c7d6;
+    color: #ffffff;
+    font-family: "AA Stetica Regular", sans-serif;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color 0.18s ease, transform 0.18s ease;
+}
+
+.tool-page__calculate:disabled {
+    cursor: default;
+}
+
+.tool-page__calculate--pressed {
+    background: #8eafc4;
+    transform: scale(0.985);
+}
+
+.tool-page__result {
+    margin: 27px 0 0;
+    align-self: center;
+    font-family: "VAG World", sans-serif;
+    font-size: 24px;
+    line-height: 1.05;
+    text-align: center;
+    color: #131515;
+    white-space: pre-line;
+}
+
+.tool-page__subtitle {
+    margin: 0;
+    max-width: 310px;
+    font-family: "AA Stetica Regular", sans-serif;
+    font-size: 16px;
+    line-height: 1.28;
+    color: #131515;
+}

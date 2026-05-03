@@ -1,0 +1,158 @@
+.new-step {
+    position: relative;
+    width: 390px;
+    height: 844px;
+    background: #fff;
+    overflow: hidden;
+}
+
+.new-step__glow {
+    position: absolute;
+    top: -138px;
+    left: -18px;
+    width: 278px;
+    height: 278px;
+    border-radius: 50%;
+    background: #fff5cd;
+    filter: blur(48px);
+    pointer-events: none;
+}
+
+.new-step__content {
+    position: relative;
+    z-index: 1;
+    padding: 43px 16px 0;
+}
+
+.new-step__title {
+    margin: 0 0 24px;
+    font-family: "VAG World", sans-serif;
+    font-size: 26px;
+    line-height: 1.15;
+    color: #131515;
+}
+
+.new-step__section {
+    margin-bottom: 30px;
+}
+
+.new-step__section-title {
+    margin: 0 0 12px;
+    font-family: "AA Stetica Regular", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #131515;
+}
+
+.new-step__field-shell,
+.new-step__cancel {
+    position: relative;
+    border: none;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.26), rgba(255, 255, 255, 0.09));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), inset 0 -1px 10px rgba(0, 0, 0, 0.03);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+.new-step__field-shell::before,
+.new-step__cancel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, rgba(232, 102, 120, 0.6), rgba(255, 245, 205, 0.6));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+}
+
+.new-step__field-shell {
+    width: 100%;
+    height: 44px;
+    box-sizing: border-box;
+    border-radius: 15px;
+}
+
+.new-step__field-shell + .new-step__field-shell {
+    margin-top: 12px;
+}
+
+.new-step__field {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    border: none;
+    background: transparent;
+    padding: 0 16px;
+    font-family: "AA Stetica Regular", sans-serif;
+    font-size: 15px;
+    color: #131515;
+    outline: none;
+}
+
+.new-step__field::placeholder {
+    color: #c8c8c8;
+}
+
+.new-step__actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.new-step__cancel,
+.new-step__submit {
+    height: 44px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.new-step__cancel {
+    overflow: hidden;
+}
+
+.new-step__cancel span,
+.new-step__submit span {
+    font-family: "AA Stetica Regular", sans-serif;
+    font-size: 15px;
+}
+
+.new-step__cancel span {
+    position: relative;
+    z-index: 1;
+    color: #131515;
+}
+
+.new-step__submit {
+    position: relative;
+    border: none;
+    background: #a9c6d8;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24);
+    overflow: hidden;
+}
+
+.new-step__submit::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #7ba4bd;
+    opacity: 0;
+    transition: opacity 0.18s ease;
+}
+
+.new-step__submit span {
+    position: relative;
+    z-index: 1;
+    color: #ffffff;
+}
+
+.new-step__submit:active::before,
+.new-step__submit--submitting::before {
+    opacity: 1;
+}
+
+.new-step__submit:disabled {
+    cursor: default;
+}

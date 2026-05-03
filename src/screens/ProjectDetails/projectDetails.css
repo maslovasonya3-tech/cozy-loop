@@ -1,0 +1,220 @@
+.project-details {
+    position: relative;
+    width: 390px;
+    height: 844px;
+    background: #fff;
+    overflow: hidden;
+}
+
+.project-details__glow {
+    position: absolute;
+    top: -138px;
+    left: -18px;
+    width: 278px;
+    height: 278px;
+    border-radius: 50%;
+    background: #fff5cd;
+    filter: blur(48px);
+    pointer-events: none;
+}
+
+.project-details__content {
+    position: relative;
+    z-index: 1;
+    padding: 43px 16px 0;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.project-details__header {
+    display: grid;
+    grid-template-columns: 20px 1fr auto;
+    align-items: center;
+    column-gap: 10px;
+    margin-bottom: 16px;
+}
+
+.project-details__back,
+.project-details__edit,
+.project-details__delete {
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+}
+
+.project-details__back {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.project-details__back img {
+    width: 12px;
+    height: 20px;
+}
+
+.project-details__title {
+    margin: 0;
+    font-family: "VAG World", sans-serif;
+    font-size: 26px;
+    color: #131515;
+}
+
+.project-details__edit {
+    font-family: "AA Stetica Regular", sans-serif;
+    font-size: 16px;
+    color: #ea6b7f;
+}
+
+.project-details__progress-section {
+    margin-bottom: 22px;
+}
+
+.project-details__progress-text,
+.project-details__remaining-text,
+.project-details__section-title,
+.project-details__delete span {
+    font-family: "AA Stetica Regular", sans-serif;
+}
+
+.project-details__progress-text {
+    margin: 0 0 12px;
+    font-size: 16px;
+    color: #131515;
+}
+
+.project-details__progress-bar {
+    width: 100%;
+    height: 20px;
+    border-radius: 12px;
+    border: 1px solid #8fb1c8;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.project-details__progress-fill {
+    height: 100%;
+    border-radius: 12px;
+    background: #7ca4bd;
+}
+
+.project-details__remaining-text {
+    margin: 8px 0 0;
+    font-size: 14px;
+    color: #b3b3b3;
+}
+
+.project-details__section-title {
+    margin: 0 0 14px;
+    font-size: 16px;
+    color: #131515;
+}
+
+.project-details__counter-card {
+    position: relative;
+    min-height: 154px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.26), rgba(255, 255, 255, 0.09));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), inset 0 -1px 10px rgba(0, 0, 0, 0.03);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    padding: 34px 16px 12px;
+    box-sizing: border-box;
+}
+
+.project-details__counter-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, rgba(232,102,120,0.6), rgba(255,245,205,0.6));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+}
+
+.project-details__counter-value {
+    position: relative;
+    width: fit-content;
+    margin: 0 auto 30px;
+}
+
+.project-details__counter-current {
+    font-family: "Caveat", cursive;
+    font-size: 60px;
+    line-height: 1;
+    color: #131515;
+}
+
+.project-details__counter-total {
+    position: absolute;
+    top: 8px;
+    right: -58px;
+    font-family: "Caveat", cursive;
+    font-size: 28px;
+    line-height: 1;
+    color: #b4b4b4;
+}
+
+.project-details__counter-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.project-details__counter-button {
+    height: 46px;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    transition: background 0.14s ease;
+}
+
+.project-details__counter-button span {
+    font-family: "AA Stetica Regular", sans-serif;
+    font-size: 32px;
+    line-height: 1;
+    color: #ffffff;
+}
+
+.project-details__counter-button--minus {
+    background: #b4b2b3;
+}
+
+.project-details__counter-button--minus:active {
+    background: #9d9a9b;
+}
+
+.project-details__counter-button--plus {
+    background: #a9c6d8;
+}
+
+.project-details__counter-button--plus:active {
+    background: #7ca4bd;
+}
+
+.project-details__delete {
+    position: absolute;
+    right: 16px;
+    bottom: 60px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.project-details__delete span {
+    font-size: 16px;
+    color: #ea6b7f;
+}
+
+.project-details__delete img {
+    width: 18px;
+    height: 21px;
+}

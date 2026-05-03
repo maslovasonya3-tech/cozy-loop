@@ -1,0 +1,51 @@
+html,
+body,
+#root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    overflow: hidden;
+}
+
+@font-face {
+    font-family: "VAG World";
+    src: url("../assets/fonts/VAG World.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "AA Stetica Medium";
+    src: url("../assets/fonts/AA Stetica Medium.otf") format("opentype");
+}
+
+@font-face {
+    font-family: "AA Stetica Regular";
+    src: url("../assets/fonts/AA Stetica Regular.otf") format("opentype");
+}
+
+@font-face {
+    font-family: "Caveat";
+    src: url("../assets/fonts/caveat/Caveat-Regular.ttf") format("truetype");
+}
+
+#root {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eee;
+}
+
+.app-shell {
+    width: 390px;
+    height: 844px;
+    position: relative;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.app-shell--tools {
+    overflow: visible;
+}
